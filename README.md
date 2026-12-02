@@ -1,4 +1,4 @@
-hi! duck here, i made this thing. tldr 
+hi! duck here, i made this thing. tldr  
 - fully free to use
 - downloadable
 - made with ellipsus and obsidian in mind but should be portable everywhere

@@ -41,7 +41,7 @@
 **Stereotypes:** (+ how they came about, and are they true?)
 	 Stereotype paragraph goes here.
 
-# Cities and Settlements
+# Cities and Settlements 
 (can also use for States with some edits, i think, but I figured they weren't as important. Copy paste as needed.)
 ### City 1
 **Name:** (as always, as many as wanted)
